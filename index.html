@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1764df">
+<title>FAST SMM PANEL BD</title>
+<style>
+:root{--blue:#1764df;--cyan:#12a9dc;--ink:#17243b;--muted:#75839a;--line:#e3edf8;--bg:#f4f8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;color:var(--ink)}
+.top{background:linear-gradient(120deg,#1454d6,#149ee2);color:white;padding:18px 16px 22px;border-radius:0 0 24px 24px;box-shadow:0 8px 22px #1764df35}
+.brand{font-size:20px;font-weight:900;letter-spacing:.3px}.sub{font-size:12px;opacity:.85;margin-top:3px}
+.toprow{display:flex;justify-content:space-between;align-items:center}.pill{background:#ffffff25;border:1px solid #ffffff65;border-radius:24px;padding:8px 13px;font-weight:700;font-size:13px}
+.wrap{max-width:620px;margin:auto;padding:14px 14px 100px}.notice{background:white;border:1px solid var(--line);border-radius:16px;padding:13px;margin:14px 0;font-weight:700;box-shadow:0 5px 16px #163c7410}
+.wallet{background:linear-gradient(120deg,#1454d6,#347ff2);color:white;border-radius:22px;padding:20px;margin:14px 0;box-shadow:0 12px 25px #1764df35}.wallet small{opacity:.85;letter-spacing:1px}.balance{font-size:32px;font-weight:900;margin:6px 0 12px}
+.section-title{font-size:13px;font-weight:900;letter-spacing:.5px;color:#63748e;margin:20px 2px 10px}
+.socials{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.social{background:white;border:1px solid var(--line);border-radius:15px;padding:12px 3px;text-align:center;box-shadow:0 4px 12px #163c7410;font-size:23px}.social span{display:block;font-size:10px;font-weight:700;margin-top:4px}
+.card{background:white;border:1px solid var(--line);border-radius:17px;padding:14px;margin:10px 0;box-shadow:0 5px 16px #163c740b}
+label{display:block;font-size:12px;font-weight:800;color:#63748e;margin:12px 0 6px}
+input,select{width:100%;border:1px solid #dce7f3;background:#fbfdff;border-radius:12px;padding:13px;font:inherit;color:var(--ink);outline:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f2f8ff;border-radius:12px;padding:10px}.stat small{font-size:10px;color:var(--muted);font-weight:800}.stat b{display:block;margin-top:4px;color:#d33}
+.btn{border:0;border-radius:14px;padding:14px 16px;width:100%;background:linear-gradient(110deg,#1261dc,#12a8dc);color:white;font-size:15px;font-weight:900;margin-top:14px;box-shadow:0 6px 0 #1251b5;cursor:pointer}
+.nav{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(110deg,#1261dc,#18a9df);display:flex;justify-content:space-around;padding:10px 4px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px #1764df30;border-radius:20px 20px 0 0}
+.nav button{background:none;border:0;color:white;font-size:11px;font-weight:800;display:grid;gap:3px;justify-items:center}.nav strong{font-size:20px}
+.page{display:none}.page.active{display:block}.hint{font-size:12px;color:var(--muted);line-height:1.6}.row{display:flex;justify-content:space-between;gap:10px;align-items:center}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="toprow"><div><div class="brand">FAST SMM PANEL BD 🇧🇩</div><div class="sub">Welcome to your panel</div></div><div class="pill">🔔　BDT ৳</div></div>
+</header>
+<main class="wrap">
+ <section id="home" class="page active">
+  <div class="notice">🎁 স্বাগতম! FAST SMM PANEL BD</div>
+  <div class="wallet"><div class="row"><small>WALLET BALANCE</small><b>৳ BDT</b></div><div class="balance">৳0.00</div><small>YOUR ACCOUNT WALLET</small></div>
+  <div class="section-title">PLACE NEW ORDER · SOCIAL PLATFORMS</div>
+  <div class="socials">
+   <div class="social">▶️<span>YouTube</span></div><div class="social">📸<span>Instagram</span></div><div class="social">f<span>Facebook</span></div><div class="social">♪<span>TikTok</span></div><div class="social">✈️<span>Telegram</span></div>
+  </div>
+  <div class="card">
+   <div class="section-title">NEW ORDER</div>
+   <label>1. CATEGORY SELECTION</label><select id="category"><option>YouTube</option><option>Instagram</option><option>Facebook</option><option>TikTok</option><option>Telegram</option></select>
+   <label>2. SERVICE SELECTION</label><select id="service"><option>Demo service — connect provider later</option></select>
+   <div class="stats"><div class="stat"><small>RATE (1000)</small><b>৳0.00</b></div><div class="stat"><small>LIMIT</small><b>—</b></div><div class="stat"><small>AVG. TIME</small><b>—</b></div></div>
+   <label>3. TARGET LINK</label><input placeholder="Paste target link here" />
+   <label>4. ORDER QUANTITY</label><input type="number" min="1" placeholder="e.g. 500" />
+   <p class="hint">এটি একটি ডিজাইন ডেমো। বাস্তব অর্ডার এখনো চালু নয়।</p>
+   <button class="btn" onclick="alert('এটি ডেমো। বাস্তব অর্ডারের জন্য অনুমোদিত backend ও provider integration প্রয়োজন।')">CONFIRM ORDER</button>
+  </div>
+ </section>
+ <section id="orders" class="page"><div class="section-title">MY ORDERS</div><div class="card">এখনো কোনো অর্ডার নেই।<p class="hint">বাস্তব অর্ডার হিস্ট্রি backend সংযুক্ত হলে দেখাবে।</p></div></section>
+ <section id="premium" class="page"><div class="section-title">PREMIUM</div><div class="card">Premium membership details<p class="hint">প্যাকেজ ও সুবিধার তথ্য এখানে যোগ করা যাবে।</p></div></section>
+ <section id="funds" class="page"><div class="section-title">ADD FUNDS</div><div class="wallet"><small>CURRENT BALANCE</small><div class="balance">৳0.00</div><small>BDT WALLET</small></div><div class="card"><label>PAYMENT METHOD</label><select><option>bKash</option><option>Nagad</option><option>Manual payment (admin review)</option></select><label>AMOUNT (৳)</label><input type="number" min="1" placeholder="Enter amount"><p class="hint">এটি শুধু UI ডেমো। কোনো টাকা পাঠাবেন না; payment gateway সংযুক্ত নয়।</p><button class="btn" onclick="alert('Payment এখনো সক্রিয় নয়।')">CONTINUE</button></div></section>
+ <section id="settings" class="page"><div class="section-title">SETTINGS</div><div class="card"><b>FAST SMM PANEL BD</b><p class="hint">Profile · Language · Support · Referral</p></div></section>
+</main>
+<nav class="nav">
+ <button onclick="show('orders')"><strong>▤</strong>ORDERS</button><button onclick="show('premium')"><strong>♛</strong>PREMIUM</button><button onclick="show('home')"><strong>⌂</strong>HOME</button><button onclick="show('funds')"><strong>▣</strong>FUNDS</button><button onclick="show('settings')"><strong>⚙</strong>SETTINGS</button>
+</nav>
+<script>
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+</script>
+</body></html>
